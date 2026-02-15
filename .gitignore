@@ -1,0 +1,5 @@
+backend/.env
+frontend/.env
+frontend/.next
+frontend/node_modules
+__pycache__
