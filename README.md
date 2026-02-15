@@ -44,6 +44,10 @@ POST http://localhost:8000/api/v1/auth/register
 4. Login from web UI:
 - `http://localhost:3000/login`
 
+Main page preview:
+
+![TCM Assistant Main Page](docs/images/main-page.png)
+
 ## Current API Coverage
 
 - Auth: register/login
